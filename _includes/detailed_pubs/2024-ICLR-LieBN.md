@@ -1,7 +1,7 @@
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2024</div><img src='images/paper_images/ICLR24-LieBN.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[A Lie Group Approach to Riemannian Batch Normalization](https://openreview.net/pdf?id=okYdj8Ysru) \\
+[A Lie Group Approach to Riemannian Batch Normalization](https://openreview.net/forum?id=okYdj8Ysru) \\
 **Ziheng Chen**, Yue Song, Yunmei Liu, Nicu Sebe. 
 [[Code](https://github.com/GitZH-Chen/LieBN)] 
 <strong><span class='show_paper_citations' data='14484195843036454174'></span></strong>
