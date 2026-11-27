@@ -1,7 +1,7 @@
 # 🔔 News
 
 <style>
-.news-panel { --news-pubs: #245b96; --news-talks: #7045a0; --news-awards: #805b13; --news-service: #176b59; }
+.news-panel { --news-pubs: #245b96; --news-talks: #7045a0; --news-awards: #805b13; --news-service: #176b59; --news-career: #9b405a; }
 .news-panel .news-filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
 .news-panel .news-filters[hidden] { display: none; }
 .news-panel .news-filter { --filter-color: #535b65; --filter-bg: #f3f5f7; --filter-active: #e0e5eb; font: inherit; font-size: .85em; font-weight: 600; line-height: 1.4; padding: 5px 11px; border: 1px solid transparent; border-radius: 4px; background: var(--filter-bg); color: var(--filter-color); cursor: pointer; margin: 0; }
@@ -16,16 +16,19 @@
 .news-panel .news-talks { color: var(--news-talks); background: #f2ecfa; }
 .news-panel .news-awards { color: var(--news-awards); background: #faf1db; }
 .news-panel .news-service { color: var(--news-service); background: #e6f4ef; }
+.news-panel .news-career { color: var(--news-career); background: #f9eaf0; }
 </style>
 <div class="news-panel" id="news-panel">
   <div class="news-filters" role="group" aria-label="Filter news" hidden>
     <button class="news-filter" type="button" data-filter="all" aria-pressed="true" aria-controls="news-list">All <span class="news-count"></span></button>
+    <button class="news-filter" type="button" data-filter="career" aria-pressed="false" aria-controls="news-list">Career</button>
     <button class="news-filter" type="button" data-filter="pubs" aria-pressed="false" aria-controls="news-list">Pubs</button>
     <button class="news-filter" type="button" data-filter="talks" aria-pressed="false" aria-controls="news-list">Talks</button>
     <button class="news-filter" type="button" data-filter="awards" aria-pressed="false" aria-controls="news-list">Awards</button>
     <button class="news-filter" type="button" data-filter="service" aria-pressed="false" aria-controls="news-list">Service</button>
   </div>
   <ul class="news-list" id="news-list">
+  <li data-category="career"><span class="news-tag news-career">Career</span> <strong>2026.12</strong>: Joined <a href="https://is.mpg.de/en">MPI-IS</a> as a postdoctoral researcher, working with Prof. <a href="https://is.mpg.de/~bs">Bernhard Schölkopf</a>.</li>
   <li data-category="awards"><span class="news-tag news-awards">Awards</span> <strong>2026.11</strong>: Awarded the <a href="https://blog.google/company-news/outreach-and-initiatives/google-org/phd-fellows-2026/">2026 Google PhD Fellowship</a>. [<a href="https://mag.unitn.it/premi-e-riconoscimenti/122005/google-phd-fellowship-a-ziheng-chen">UniTrento coverage</a>]</li>
   <li data-category="pubs"><span class="news-tag news-pubs">Pubs</span> <strong>2026.11</strong>: GeoResNet accepted to KDD 2027 as an <span style="color:#d32f2f">oral</span> presentation. Congrats to Rui and Jianhang!</li>
   <li data-category="pubs"><span class="news-tag news-pubs">Pubs</span> <strong>2026.09</strong>: Manifold embedding accepted to EMNLP 2026 as an <span style="color:#d32f2f">oral</span> presentation (review score: <a href="https://stats.aclrollingreview.org/iterations/2026/may/">top 0.5%</a>). Congrats to Xianglong!</li>
