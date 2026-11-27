@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Ziheng Chen"
-description              : "University of Trento"
+description              : "MPI-IS, Tübingen"
 repository               : "GitZH-Chen/gitzh-chen.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,10 +23,10 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Ziheng Chen"
   avatar           : "images/photo.jpeg"
-  bio              : "Ph.D. student"
-  location         : "Trento, Italy"
-  visiting_institution : "MPI-IS, Tübingen (Visiting)"
-  visiting_location : "Tübingen, Germany"
+  bio              : "Postdoctoral Researcher"
+  location         : "Tübingen, Germany"
+  visiting_institution :
+  visiting_location :
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=47Y-sn4AAAAJ&hl=en"
