@@ -21,7 +21,7 @@ For a complete list of publications, please visit my [Google Scholar](https://sc
 <div class="publication-numbering publication-numbering--preprints" markdown="1">
 
 **Preprints**
-{% comment %}{% include pubs/Arxiv/2026-Arxiv-RDL-Thesis.md %}{% endcomment %}
+{% include pubs/Arxiv/2026-Arxiv-RDL-Thesis.md %}
 {% include pubs/Arxiv/2026-Arxiv-LieBN.md %}
 {% include pubs/Arxiv/2025-Arxiv-GyroBN-Extension.md %}
 
