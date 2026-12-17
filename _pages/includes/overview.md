@@ -8,8 +8,9 @@
       <button id="researchZoomIn" type="button" aria-label="Zoom in research map">+</button>
     </div>
   </div>
-  <iframe id="researchFrame" src="research-overview.html" width="100%" height="800" frameborder="0" scrolling="no" title="Interactive research overview"></iframe>
-  <a class="research-overview-full-link" href="research-overview.html" target="_blank" rel="noopener">View full map</a>
+  {% assign map_version = site.time | date: '%s' %}
+  <iframe id="researchFrame" src="research-overview.html?v={{ map_version }}" width="100%" height="800" frameborder="0" scrolling="no" title="Interactive research overview"></iframe>
+  <a class="research-overview-full-link" href="research-overview.html?v={{ map_version }}" target="_blank" rel="noopener">View full map</a>
 </div>
 
 <style>
