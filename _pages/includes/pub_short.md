@@ -31,6 +31,8 @@ For a complete list of publications, please visit my [Google Scholar](https://sc
 
 **Conferences**
 {% include pubs/Conferences/2027-KDD27-GeoResNet.md %}
+{% include pubs/Conferences/2027-ICLR27-PHNN.md %}
+{% include pubs/Conferences/2027-ICLR27-NormalizedSPD.md %}
 {% include pubs/Conferences/2026-NeurIPS26-BTL.md %}
 {% include pubs/Conferences/2026-NeurIPS26-PVFormer.md %}
 {% include pubs/Conferences/2026-NeurIPS26-UMLR.md %}
